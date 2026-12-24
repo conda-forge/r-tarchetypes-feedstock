@@ -3,7 +3,7 @@
 
 package:
   name: r-tarchetypes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9a50070750091253df9355fd77d53f967ea005da029ce9aa5df059c718948762
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
